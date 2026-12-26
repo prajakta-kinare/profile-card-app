@@ -19,18 +19,6 @@ Technologies Used
 - Dart
 - Material Design
 
-Project Structure
-
-profile-card-app/
-│
-├── lib/
-│   └── main.dart
-│
-├── screenshots/
-│   └── profile-card.png
-│
-└── README.md
-
 Application Preview
 
 The application displays a profile card with personal and contact information.
